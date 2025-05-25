@@ -1,4 +1,5 @@
-# How to start the code in your Dev Environment
+# Quick Start
+## How to start the code in your Dev Environment
 Assume you are using the intellij:  
 ![](https://github.com/mkyuangithub/fountain-rag/blob/main/img/wiki/1.jpg)
 ![图片](https://github.com/user-attachments/assets/41f715ed-e86c-4b95-9912-3ab72b2b6da8)

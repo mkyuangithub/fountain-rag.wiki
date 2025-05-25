@@ -14,6 +14,7 @@ And in spring boot the SECRET KEY is configured here in the nacos->local namespa
 **Please make sure the SECRET KEY must be in 16 words length and mixed with Alpha & Number, because we use the PBEWithAES to encrypt and decrypt.**
 
 ## How to start the code in your Dev Environment
+### Start the spring boot backend
 Assume you are using the intellij:  
 ![](https://github.com/mkyuangithub/fountain-rag/blob/main/img/wiki/1.jpg)
 ![图片](https://github.com/user-attachments/assets/41f715ed-e86c-4b95-9912-3ab72b2b6da8)
@@ -24,3 +25,19 @@ Assume you are using the intellij:
 You should start the both of 2 projects:
 * fountaingateway
 * fountainbase
+![图片](https://github.com/user-attachments/assets/d5e3d27c-9063-4fe3-9a95-3f28edc47b9e)
+
+### Start the vue3 frontend
+![图片](https://github.com/user-attachments/assets/794e5c4b-697d-4ead-9d05-74eb221936ed)
+it run at http://localhost:8200.
+
+###Start the python flask service
+* Start the FountainBGE.py
+* Start the FountainOcr.py
+![图片](https://github.com/user-attachments/assets/a435f7cb-cf5c-4406-9160-5c465162a462)
+
+The flask service will use the apiKey in the Http Header to communicate with FountainBase by HTTP method.
+So you should also:
+* Config the api key as a OS environment: X_API_KEY, and make sure both python and nacos use the same X_API_KEY.
+![图片](https://github.com/user-attachments/assets/fd301306-b660-405c-88ce-b991d7c0fc4b)
+You can set the X_API_KEY as any value like: password123

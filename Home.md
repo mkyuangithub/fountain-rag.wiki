@@ -43,3 +43,11 @@ So you should also:
 ![图片](https://github.com/user-attachments/assets/fd301306-b660-405c-88ce-b991d7c0fc4b)  
 
 You can set the X_API_KEY as any value like: password123
+
+# Login into Fountain  
+Open a web and input: http://localhost:8200, you will get the login page as following figure shows:  
+![图片](https://github.com/user-attachments/assets/a07ad5f9-708f-42c4-82cd-efeeb70f66b4)  
+
+I've implemented the multi-language function both in frontend and backend, and have translated some page into multi-language(currently support Eng & CHN), and will finished the translation later.
+
+

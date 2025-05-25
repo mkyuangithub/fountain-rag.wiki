@@ -52,4 +52,9 @@ I've implemented the multi-language function both in frontend and backend, and h
 
 I you've successfully import the fountain-rag/fountain/install/mongo-script/*.txt into your mongodb(4.2.1), and you can use "**admin/111111**" to login into the system.
 
+![图片](https://github.com/user-attachments/assets/d62193bf-5ccb-4470-896e-55aaed50f25a)  
+
+# How to use the system
+...TBD...
+
 

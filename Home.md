@@ -151,6 +151,14 @@ And then you will find your document has been accurately segmented to 2 items:
 
 ![图片](https://github.com/user-attachments/assets/36725e26-ec9b-4824-865f-c86ec184c878)
 
+Also, the detail knowledge items will be stored:
+* as index items to the elastic search
+* as detail itmes to the Qdrant items
+* as detail itmes to the mongodb
+![图片](https://github.com/user-attachments/assets/fde47561-a426-4968-946b-5ed8afdb6b80)
+![图片](https://github.com/user-attachments/assets/f96abc2a-2d7c-43b0-9554-51e73ace3de4)
+![图片](https://github.com/user-attachments/assets/2e59d614-7d8e-4aae-9ca5-2afe08f9dbef)
 
+Noticed: In mongodb there are 3 collection to store the knowledgebase and knowledge items relationships, they are: UserKnowledgeMain, UserKnowledgeFile, UserKnowledgeDetail
 
 

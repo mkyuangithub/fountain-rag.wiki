@@ -79,8 +79,11 @@ We support some pre-configured AI functionals and DIFY workflow integration sett
 - The DIFY workflow settings, is support 2 kind of DIFY flow, the Rewrite flow and the Chat flow, you can set your own DIFY flow. For different AI Agent, each AI Agent will have a rewrite and a chat flow, e.g. The Smart Retail AI Agent has 2 DIFY flow, one is rewrite, and the other one is the chat flow as following figure shows:  
 ![图片](https://github.com/user-attachments/assets/7f1c7628-afbf-4819-be25-65a9f5c4a625)
 
+**To add a DIFY workflow**  
 
+![图片](https://github.com/user-attachments/assets/ce314fc4-f06b-4dfc-ad7f-cc55473bc663)
 
+## How to create your own knowledgebase and upload your knowledge items  
 
 
 

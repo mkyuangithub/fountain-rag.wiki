@@ -231,6 +231,28 @@ Then you can directly use the picture as your "prompt" during the process "Chat 
 ## configure the chat flow DIFY process
 ![图片](https://github.com/user-attachments/assets/d7da7888-8478-490f-9d36-d1aa84ce7a35)
 
+# How to use the chat
+
+![图片](https://github.com/user-attachments/assets/ee4f94cb-bb6d-4678-bd04-5319309e388f)
+
+The Rewrite->Retrieve->Read process is very fast and in a high performace and good RAG retrieve quality.  
+
+If one time's retrieved result is more than 10 items, we also support the AI pagination functional.
+
+![图片](https://github.com/user-attachments/assets/51479c4d-bc49-407d-b4d5-60f094192556)
+
+We also put a complete AI Agent sample, the SmartPurchase under:
+
+![图片](https://github.com/user-attachments/assets/966e39e4-f779-4cd1-ac15-00b305ce640b)
+
+It support the :
+
+* multi-model chat, user can directly use a picture as "prompt"; 
+* and can disply the introduced products' picture;
+![050db0cfd68148409cb70b8d177854a9](https://github.com/user-attachments/assets/dfa613e8-13af-4d0f-886d-cad0cb00260b)
+![1cf6a792f5f14d528b131cf822cdb7b7](https://github.com/user-attachments/assets/497df7e2-2620-464e-9875-12c9c8fbc6ed)
+![图片](https://github.com/user-attachments/assets/7f74e2fe-a4a0-46b6-80c7-4abfd46b2241)
+
 
 
 

@@ -72,6 +72,14 @@ You can create a Master<->Slave model group like following figures shows:
 ![图片](https://github.com/user-attachments/assets/e11eecf9-a639-4bc3-9e33-0b5300fb1931) 
 ![图片](https://github.com/user-attachments/assets/71cb41ee-2708-4487-9b2d-3409e09af9f4) 
 
+In AI Configuration->AI Function Settings.  
+![图片](https://github.com/user-attachments/assets/99b22c09-0136-4b12-9ac5-85768ae18824)
+We support some pre-configured AI functionals and DIFY workflow integration settings.  
+- The AI Functionals those will pre-configured into the system, normally it will never changed, and will be explained in detail in future "customized your code course".
+- The DIFY workflow settings, is support 2 kind of DIFY flow, the Rewrite flow and the Chat flow, you can set your own DIFY flow. For different AI Agent, each AI Agent will have a rewrite and a chat flow, e.g. The Smart Retail AI Agent has 2 DIFY flow, one is rewrite, and the other one is the chat flow as following figure shows:  
+![图片](https://github.com/user-attachments/assets/7f1c7628-afbf-4819-be25-65a9f5c4a625)
+
+
 
 
 

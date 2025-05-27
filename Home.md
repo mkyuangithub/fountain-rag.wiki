@@ -159,6 +159,29 @@ Also, the detail knowledge items will be stored:
 ![图片](https://github.com/user-attachments/assets/f96abc2a-2d7c-43b0-9554-51e73ace3de4)  
 ![图片](https://github.com/user-attachments/assets/2e59d614-7d8e-4aae-9ca5-2afe08f9dbef)  
 
-Noticed: In mongodb there are 3 collection to store the knowledgebase and knowledge items relationships, they are: UserKnowledgeMain, UserKnowledgeFile, UserKnowledgeDetail
+**Noticed: **
+In mongodb there are 3 collection to store the knowledgebase and knowledge items relationships, they are: UserKnowledgeMain, UserKnowledgeFile, UserKnowledgeDetail.
+
+Above Default chunk + AI Split use the AI Function: 20003, this is a pre-configured function.
+
+![图片](https://github.com/user-attachments/assets/213ed0b9-5a94-439a-9029-0f81ad245e1e)
+
+In AI split process, the master AI model will be used at the first, once the master AI model failure, it will use the slave AI model call again, to keep the data consistent.
+
+### How to keep a long text consisten between each chunk
+
+For example, we have thousands of words in a docx file, we want to split it into 200 paragraphs, but each paragraph we want to keep the context consisten and logically.
+
+Now we can use such combination:  
+
+![图片](https://github.com/user-attachments/assets/b3718d9e-a8c9-4f2f-a476-cecebf31e45a)  
+
+### How to keep a book consisten between each chunk  
+
+Please ref following combination:   
+![图片](https://github.com/user-attachments/assets/7898ca7c-08b2-43d4-b034-4aacf736a812)
+
+
+
 
 

@@ -55,7 +55,7 @@ I you've successfully import the fountain-rag/fountain/install/mongo-script/*.tx
 ![图片](https://github.com/user-attachments/assets/d62193bf-5ccb-4470-896e-55aaed50f25a)  
 
 # How to use the system
-*Major process  
+**Major process**  
 - Config your AI model, you can indicate the Master AI Model and the Slaver AI Model
 - Create the Knowledge Repository
 - Upload the resource into Repository(will use the AI model to execute the AI split and AI summarized functional

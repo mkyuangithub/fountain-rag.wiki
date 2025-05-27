@@ -62,6 +62,17 @@ I you've successfully import the fountain-rag/fountain/install/mongo-script/*.tx
 - User the User Management->User Chat Configuration to config a User Chat Sesstion
 - Use the AI Application->Chat, then you can "talk" with your knowledge resources which has been uploaded
 
+## How to config the AI Model
+![图片](https://github.com/user-attachments/assets/9601b085-723a-407c-921e-913dc9e1c736)
+In AI Configuration, we support multiple Enterprise Level AI Model settings(cluade and gemini will be support later).  
+For GPT series, we support the Azure Open AI Gpt Series, not the OpenAI GPT。  
+We support the ollama local model like: phi4, deepseek, qwen, etc.
+You can add the AI Model.  
+You can create a Master<->Slave model group like following figures shows:  
+![图片](https://github.com/user-attachments/assets/e11eecf9-a639-4bc3-9e33-0b5300fb1931) 
+![图片](https://github.com/user-attachments/assets/71cb41ee-2708-4487-9b2d-3409e09af9f4) 
+
+
 
 
 

@@ -182,6 +182,28 @@ Please ref following combination:
 ![图片](https://github.com/user-attachments/assets/7898ca7c-08b2-43d4-b034-4aacf736a812)
 
 
+### How to embedding a picture into Rag
+
+For example we have several products in the excel(**current system only support following excel formatter to transfer the picture into RAG**）.  
+
+![图片](https://github.com/user-attachments/assets/cf81fae8-a32a-42ca-ad85-be9f857c4fc5)
+
+Once we upload such file, we can use following combination:
+
+![图片](https://github.com/user-attachments/assets/7681791a-8b99-4dc1-9837-21ba39af28c9)
+
+After use above combination, the popup dialogue will be different.
+
+![图片](https://github.com/user-attachments/assets/548c9d15-c5b6-4082-adb7-fb706e07e801)
+
+Make sure you select the "need Multimodel Embedding" option, then the picture in the excel will be stored into a additional collection in the Qdrant:  
+
+![图片](https://github.com/user-attachments/assets/2fb5f496-e75f-4310-a519-432342e82f43)
+
+It use the XXXX_VL as the postfix.
+
+Then you can directly use the picture as your "prompt" during the process "Chat with your knowledgeBase".
+
 
 
 

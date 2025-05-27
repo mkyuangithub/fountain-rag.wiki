@@ -126,9 +126,31 @@ So normally we have to split such sentence into 2 sentence, one for Blue Mountai
 In Fountain Rag, you can use AI do such things for us:
 
 * keep the chunk method as Default.
-* Choose the AI Split(each upload your need choose the AI Split or Not manually
+* Choose the AI Split(each upload your need choose the AI Split or Not by manual as following settings
 
 ![图片](https://github.com/user-attachments/assets/745fca3e-a07d-49cb-bb96-f74bfb7c47c0)
+
+Click upload button to upload this documents. Each time it will popup a dialogue, click "submit"
+
+![图片](https://github.com/user-attachments/assets/79ff2bf7-30ab-4cca-9a3f-8a5f6c83bf65)
+
+Then you can see the AI split process status
+
+![图片](https://github.com/user-attachments/assets/fd9ebb61-a636-430d-9b9c-ffda8f2f843e)
+
+In a very short time, the AI will finish the split process and embedding process.
+
+Now you can click the "view detail" button as following figure shows:
+
+![图片](https://github.com/user-attachments/assets/62b3434c-ad68-401d-ace1-d197a8a7e902)
+
+And then you will find your document has been accurately segmented to 2 items:
+
+* one for Blue Mountain Coffee
+* one for Hot Dog
+
+![图片](https://github.com/user-attachments/assets/36725e26-ec9b-4824-865f-c86ec184c878)
+
 
 
 

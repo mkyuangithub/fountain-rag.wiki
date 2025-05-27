@@ -204,6 +204,34 @@ It use the XXXX_VL as the postfix.
 
 Then you can directly use the picture as your "prompt" during the process "Chat with your knowledgeBase".
 
+# How to configure a "Chat"
+
+## Create the user those can use the "Chat"
+
+![图片](https://github.com/user-attachments/assets/dda5ad1b-f2ed-47e4-83dc-949ae7d5645b)
+
+## Configure the "Chat"
+
+![图片](https://github.com/user-attachments/assets/42578661-6700-4237-8c92-cecae5af4bd6)
+
+## create a chat configuration  
+
+![图片](https://github.com/user-attachments/assets/1b37af77-1aba-423d-b823-f7e941e1592c)
+
+## indicate the users those who can use such chat
+
+![图片](https://github.com/user-attachments/assets/e3df6437-8b67-467f-af68-43510ee890c8)
+
+## indicate the knowledgebase which can be used for the chat
+![图片](https://github.com/user-attachments/assets/2a924ff5-3552-4a78-8649-4422669c67cf)
+
+## configure the Rewrite Prompt DIFY process
+![图片](https://github.com/user-attachments/assets/7b1c643d-3678-4c10-9a6c-d5de54b7a189)
+
+##configure the chat flow DIFY process
+![图片](https://github.com/user-attachments/assets/d7da7888-8478-490f-9d36-d1aa84ce7a35)
+
+
 
 
 

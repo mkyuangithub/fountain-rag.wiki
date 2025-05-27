@@ -228,7 +228,7 @@ Then you can directly use the picture as your "prompt" during the process "Chat 
 ## configure the Rewrite Prompt DIFY process
 ![图片](https://github.com/user-attachments/assets/7b1c643d-3678-4c10-9a6c-d5de54b7a189)
 
-##configure the chat flow DIFY process
+## configure the chat flow DIFY process
 ![图片](https://github.com/user-attachments/assets/d7da7888-8478-490f-9d36-d1aa84ce7a35)
 
 

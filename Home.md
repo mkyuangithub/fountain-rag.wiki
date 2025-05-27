@@ -85,5 +85,14 @@ We support some pre-configured AI functionals and DIFY workflow integration sett
 
 ## How to create your own knowledgebase and upload your knowledge items  
 
+![图片](https://github.com/user-attachments/assets/760c9d07-75d4-4a8f-84de-3c0d29d7cdc0)
+Once you add a knowledgebase, it will create following items in the system:  
+* One index in elastic search(your must install the elastic search, the elastic search is used for multi-retrieve).
+* One collection in mongodb
+* One collection in Qdrant
+For examge we create a knowledgebase name's Test as following figure shows:  
+![图片](https://github.com/user-attachments/assets/b7280f2e-14a1-4fbb-ad0e-849ae1ae01a9)
+
+
 
 

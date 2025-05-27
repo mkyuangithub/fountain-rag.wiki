@@ -93,7 +93,7 @@ Once you add a knowledgebase, it will create following items in the system:
 For examge we create a knowledgebase name's Test as following figure shows:  
 ![图片](https://github.com/user-attachments/assets/b7280f2e-14a1-4fbb-ad0e-849ae1ae01a9)
 
-After we click the "Ok" Button
+After we click the "submit" Button
 ![图片](https://github.com/user-attachments/assets/3ac2e3a0-3e21-4446-924b-2a80056ee4ea)
 
 It will also create the index in elastic search:   
@@ -107,6 +107,28 @@ And will create the mongodb collection
 And it also will create the collection in the Qdrant  
 ![图片](https://github.com/user-attachments/assets/15e7751d-7616-4b6b-a77e-f97b5842efc2)
 
+### How to upload your resource into the knowledgebase you just created
+
+![图片](https://github.com/user-attachments/assets/daefa798-aec0-4c6d-9bf7-0ec2d47ec0c0)
+
+System support read one document for each time, support the .txt, csv, xls, xlsx, doc, docx, pdf formatter.
+
+The default chunk method is 400 words for each chunk.
+
+But you can expand the advanced chunk settings to use the AI chunk functional.
+
+For example, you have a txt like following items:
+
+![图片](https://github.com/user-attachments/assets/000261c8-7cea-479b-95d7-b43e57054142)
+
+It descripes 2 things in one sentence, if we directly embedding this item into our RAG, the data quality will not be good.  
+So normally we have to split such sentence into 2 sentence, one for Blue Mountain Coffee, and the other one for Hot Dog. But assume if we have thousands of such items, how many human efforts we have to pay?  
+In Fountain Rag, you can use AI do such things for us:
+
+* keep the chunk method as Default.
+* Choose the AI Split(each upload your need choose the AI Split or Not manually
+
+![图片](https://github.com/user-attachments/assets/745fca3e-a07d-49cb-bb96-f74bfb7c47c0)
 
 
 

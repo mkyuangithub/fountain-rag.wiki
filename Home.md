@@ -93,6 +93,20 @@ Once you add a knowledgebase, it will create following items in the system:
 For examge we create a knowledgebase name's Test as following figure shows:  
 ![图片](https://github.com/user-attachments/assets/b7280f2e-14a1-4fbb-ad0e-849ae1ae01a9)
 
+After we click the "Ok" Button
+![图片](https://github.com/user-attachments/assets/3ac2e3a0-3e21-4446-924b-2a80056ee4ea)
+
+It will also create the index in elastic search:   
+
+![图片](https://github.com/user-attachments/assets/d34a9305-28c1-4e93-81e0-df46595477d4)
+
+And will create the mongodb collection  
+
+![图片](https://github.com/user-attachments/assets/f2402195-fa89-4b29-90b7-298eaf693b4e)
+
+And it also will create the collection in the Qdrant  
+![图片](https://github.com/user-attachments/assets/15e7751d-7616-4b6b-a77e-f97b5842efc2)
+
 
 
 
